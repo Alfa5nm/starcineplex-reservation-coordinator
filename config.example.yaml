@@ -1,0 +1,23 @@
+event:
+  branch: Example venue
+  movie: Example movie
+  date: 2026-12-15
+  time: "18:30"
+limits:
+  seats_per_principal: 2
+  poll_seconds: 1.6
+  hold_minutes: 5
+  max_cycles: 8
+channel:
+  token: "123456:replace-with-bot-token"
+  chat_ids: [123456789]
+  dedupe_seconds: 30
+upstream:
+  catalog: https://api.kichole.com/catalog
+  inv: https://api.kichole.com/inventory
+  site: https://starcineplex.com
+principals:
+  - name: principal-1
+    state: states/principal-1.json
+    proxy: null
+headless: true
